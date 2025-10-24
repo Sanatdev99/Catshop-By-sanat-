@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catshop</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href='https://cdn.boxicons.com/fonts/basic/boxicons.min.css' rel='stylesheet'>
+    <!-- Font Awesome (cdnjs CDN, v7) -->
+   <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+  />
+
+</head>
+<body>
+    <!-- Topbar -->
+     <div class="flex justify-between items-center gap-10 px-[5%] py-5">
+           <div class="flex flex-col items-start p-6">
+                <h1 class="text-3xl font-extrabold bg-gradient-to-r from-pink-500 via-purple-500 to-blue-500 text-transparent bg-clip-text">
+                    Cat.shop
+                </h1>
+            </div>
+        <div class="hidden md:block w-1/3">
+            <form class="bg-[#e5e0f3] flex items-center gap-20 justify-between px-6 py-4 rounded-full w-full">
+                <input
+                    class="font-normal text-xl bg-transparent outline-none placeholder:text-gray-600"
+                    type="search"
+                    placeholder="Search for products..."
+                />
+                <i class="bx bx-search text-2xl text-gray-700"></i>
+            </form>
+
+        </div>
+        <div class=" hidden md:flex justify-center items-center gap-7 font-semibold text-3xl">
+            <i class='bx  bx-heart-break'  ></i> 
+            <i class='bx  bx-user'  ></i>
+            <i class='bx  bx-cart'  ></i> 
+        </div>
+          <div class="md:hidden text-3xl">
+            <i class="bx bx-menu"></i>
+        </div>
+     </div>
+     <!-- Navbar -->
+    <nav class="bg-gray-200 p-4 flex justify-center items-center gap-6 ">
+            <a href="./index.html" class="text-gray-950 font-semibold text-xl  hover:text-pink-500 hover:underline">Home</a>
+
+        <div class="relative group">
+            <button class="flex items-center gap-2 text-gray-950 font-semibold text-xl ">
+            Products <i class="fa-solid fa-caret-down"></i>
+            </button>
+
+            <!-- Dropdown -->
+            <div class="absolute hidden group-hover:block bg-white shadow-lg shadow-blue-800 rounded-xl p-10 w-[500px]">
+                <h3 class="font-bold text-gray-950 mb-4">Products</h3>
+            
+                <div class="grid grid-cols-2 gap-2 text-gray-700">
+                    <a href="grooming.html" class="capitalize hover:text-pink-500 ">Grooming & Hygiene</a>
+                    <a href="toys.html" class="capitalize hover:text-pink-500">Toys & Playtime</a>
+                    <a href="beds.html" class="capitalize hover:text-pink-500">Beds & Hammocks</a>
+                    <a href="carriers.html" class="capitalize hover:text-pink-500">Carriers & Travel</a>
+                    <a href="scratching.html" class="capitalize hover:text-pink-500">Scratching Posts</a>
+                    <a href="collars.html" class="capitalize hover:text-pink-500">Collars & Harnesses</a>
+                    <a href="home.html" class="capitalize hover:text-pink-500">Home & Lifestyle</a>
+                    <a href="health.html" class="capitalize hover:text-pink-500">Health & Wellness</a>
+                    <a href="litter.html" class="capitalize hover:text-pink-500">Litter & Accessories</a>
+                    <a href="food.html" class="capitalize hover:text-pink-500">Food & Treats</a>
+                </div>
+
+            </div>
+        </div>
+
+            <a href="./pages/about.html" class="text-gray-950 font-semibold text-xl hover:text-pink-500 hover:underline">About Us</a>
+            <a href="./pages/blog.html" class="text-gray-950 font-semibold text-xl hover:text-pink-500 hover:underline">Blog</a>
+            <a href="#" class="text-gray-950 font-semibold text-xl hover:text-pink-500 hover:underline">Communication</a>
+    </nav>
+
+    <!-- Header -->
+     <div class="bg-[url('./images/background-img-header.jpg')] bg-center bg-[length:100%_100%] bg-no-repeat w-full h-screen">
+        <div class="flex flex-col items-start px-[20%] py-20 text-white w-2/3">
+            <h1 class="font-bold text-7xl mb-5 ">
+                The cat shop  your cat dreams of
+            </h1>
+            <p class="font-medium text-xl mb-5">
+                Unique products and accessories, selected by sophisticated and well-traveled cat parents.
+            </p>
+            <div class=" bg-blue-950 px-7 py-3 rounded-full flex justify-between items-center gap-10">
+                <a class="font-medium text-xl" href="#">See our products</a>
+                <i class='bg-white p-2 rounded-full text-black text-3xl bx  bx-plus'  ></i> 
+            </div>
+        </div>
+     </div>
+     <!-- Card-section -->
+    <section class="md:-translate-y-50 py-20">
+        <div class=" flex flex-col md:flex-row justify-center items-center px-[20%] ">
+            <!-- card-1 -->
+                <div class="w-96 h-80 bg-blue-500 text-center md:text-left text-white p-8 rounded-l-3xl">
+                    <h1 class="font-semibold text-2xl mb-3">
+                        Top Tier
+                    </h1>
+                    <p class="font-normal text-xl">
+                        Our products are made from the best materials, ensuring durability, comfort and functionality.  
+                    </p>
+                </div>
+                <!-- card-2 -->
+                <div class="w-96 h-80 bg-blue-950 text-center md:text-left text-white p-8">
+                    <img class="w-30 h-30 mx-auto mb-5" src="./images/cat-sleeping-bag-card-2.png" alt="Grooming - Hygiene">
+                    <h1 class="font-semibold text-2xl mb-3">
+                        Grooming - Hygiene
+                    </h1>
+                    <div class="flex justify-center items-center gap-5">
+                        <p class="font-normal text-lg">
+                          See our products 
+                        </p>
+                        <i class=' bg-white p-2.5 rounded-full text-black bx  bx-plus'  ></i> 
+                    </div>
+                </div>
+                <!-- card-3 -->
+                <div class="w-96 h-96 bg-pink-200 text-center md:text-left text-white p-8 rounded-4xl">
+                    <img class="w-30 h-30 mx-auto mb-5" src="./images/cat-in-card.png" alt="black-cat">
+                    <h1 class="font-semibold text-2xl mb-3">
+                        Baby Kittens - Newborns
+                    </h1>
+                    <h2 class="font-normal text-xl mb-3">
+                            Find our products for your cat's health  
+                    </h2>
+                    <div class="flex justify-center items-center gap-5">
+                        <p class=" text-lg ">
+                        See our products 
+                        </p>
+                        <i class=' bg-white p-2.5 rounded-full text-black bx bx-plus'></i>      
+                    </div>
+                </div>
+                    <!-- card-4 -->
+                <div class="w-96 h-80 bg-blue-950 text-white text-center md:text-left p-8 rounded-r-4xl">
+                    <img class="w-30 h-30 mx-auto rounded-full mb-5" src="./images/cats-play-stick.jpg" alt="Games">
+                    <h1 class="font-semibold text-2xl mb-3">
+                        Games
+                    </h1>
+                    <div class="flex justify-center items-center gap-5">                  
+                        <p class="font-normal text-lg">
+                        See our products 
+                        </p>
+                        <i class=' bg-white p-2.5 rounded-full text-black bx bx-plus'></i> 
+                    </div>
+                </div>
+        </div>
+    </section>
+    <!-- Products section -->
+     <div class="px-[20%] ">
+        <!-- prodcution title  -->
+        <div class="w-1/2 mx-auto">
+            <img class=" w-20 object-contain mx-auto" src="./images/cat-fingers.png" alt="cat-finger-icon">
+            <h2 class="font-semibold text-6xl text-gray-900 text-center mb-5">
+               Products for all
+               your cat's needs 
+            </h2>
+            <p class=" text-center font-normal text-xl text-gray-500 mb-10">
+                Our collection features an excellent range of essential cat supplies, sourced from trusted brands that prioritize quality and craftsmanship.
+            </p>
+        </div>
+            <div class="flex flex-col sm:flex-row flex-wrap items-center justify-center sm:justify-between gap-4 sm:gap-10 mb-10">
+            <a href="#" class="hover:bg-gray-900 border-2 border-zinc-500 hover:text-white px-6 py-3 rounded-full font-semibold text-base sm:text-xl">Popular Products</a>
+            <a href="#" class="hover:bg-gray-900 border-2 border-zinc-500 hover:text-white px-6 py-3 rounded-full font-semibold text-base sm:text-xl">Specialized</a>
+            <a href="#" class="hover:bg-gray-900 border-2 border-zinc-500 hover:text-white px-6 py-3 rounded-full font-semibold text-base sm:text-xl">Nail salons</a>
+            <a href="#" class="hover:bg-gray-900 border-2 border-zinc-500 hover:text-white px-6 py-3 rounded-full font-semibold text-base sm:text-xl">Food Supplies</a>
+            </div>
+
+     </div>
+     <!-- productions items -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-10  sm:px-6 lg:px-[10%] py-10 mb-20">
+        <!-- Card 1 -->
+        <div class="flex flex-col bg-gray-100 hover:shadow-lg shadow-gray-950 hover:scale-110 rounded-2xl p-4 ">
+            <div class="w-full h-full md:h-60 mb-5">
+                <img class="w-full h-full object-cover rounded-2xl" src="./images/calming-support.png" alt="Calming support">
+            </div>
+                <p class="font-normal text-lg text-zinc-600 mb-3">
+                FE STYLE-HOME , SPECIALIZED , VERY POPULAR
+                </p>
+            <div class="flex justify-between items-center w-full mb-5">
+                <h3 class="text-xl">Calming Support</h3>
+                <i class="bg-white p-4 border-2 border-orange-400 rounded-full text-black bx bx-plus"></i>
+            </div>
+                <span class="inline-block bg-orange-100 px-10 py-2 rounded-full text-center">€ 22.60</span>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="flex flex-col bg-gray-100 hover:shadow-lg shadow-gray-950 hover:scale-110 rounded-2xl p-4 h-full">
+            <div class="w-full h-60 mb-5">
+                <img class="w-full h-full object-cover rounded-2xl" src="./images/Diamond white for eyes and ears.png" alt="Diamond White">
+            </div>
+                <p class="font-normal text-lg text-zinc-600 mb-3">
+                GROOMING-GRADE , SPECIALIZED , EXTREMELY POPULAR
+                </p>
+            <div class="flex justify-between items-center w-full mb-5">
+                <h3 class="text-xl">Diamond White</h3>
+                <i class="bg-white p-4 border-2 border-orange-400 rounded-full text-black bx bx-plus"></i>
+            </div>
+            <span class="inline-block bg-orange-100 px-10 py-2 rounded-full text-center">€ 15.50</span>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="flex flex-col bg-gray-100 hover:shadow-lg shadow-gray-950 hover:scale-110 rounded-2xl p-4 h-full">
+            <div class="w-full h-60 mb-5">
+                <img class="w-full h-full object-cover rounded-2xl" src="./images/small cat nail art.jpg" alt="Small Cat Nail Art">
+            </div>
+                <p class="font-normal text-lg text-zinc-600 mb-3">
+                SPECIALIZED , ESPECIALLY POPULAR , NAIL CARE
+                </p>
+            <div class="flex justify-between items-center w-full mb-5">
+                <h3 class="text-xl">Small Cat Nail Art</h3>
+                <i class="bg-white p-4 border-2 border-orange-400 rounded-full text-black bx bx-plus"></i>
+            </div>
+            <span class="inline-block bg-orange-100 px-10 py-2 rounded-full text-center">€ 19.90</span>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="flex flex-col bg-gray-100 hover:shadow-lg shadow-gray-950 hover:scale-110 rounded-2xl p-4 h-full">
+            <div class="w-full h-60 mb-5">
+                <img class="w-full h-full object-cover rounded-2xl" src="./images/cat-device3.jpg" alt="Cat Drying Device">
+            </div>
+                <p class="font-normal text-lg text-zinc-600 mb-3">
+                GROOMING-GRADE , SPECIALIZED , EXTREMELY POPULAR
+                </p>
+            <div class="flex justify-between items-center w-full mb-5">
+                <h3 class="text-xl">Cat Drying Device</h3>
+                <i class="bg-white p-4 border-2 border-orange-400 rounded-full text-black bx bx-plus"></i>
+            </div>
+            <span class="inline-block bg-orange-100 px-10 py-2 rounded-full text-center">€ 329.90</span>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="flex flex-col bg-gray-100 hover:shadow-lg shadow-gray-950 hover:scale-110 rounded-2xl p-4 h-full">
+            <div class="w-full h-60 mb-5">
+                <img class="w-full h-full object-cover rounded-2xl" src="./images/cat driniking fountain.jpeg" alt="Cat Drinking Fountain">
+            </div>
+                <p class="font-normal text-lg text-zinc-600 mb-3">
+                FE STYLE-HOME , SPECIALIZED , VERY POPULAR
+                </p>
+            <div class="flex justify-between items-center w-full mb-5">
+                <h3 class="text-xl">Drinking Fountain</h3>
+                <i class="bg-white p-4 border-2 border-orange-400 rounded-full text-black bx bx-plus"></i>
+            </div>
+            <span class="inline-block bg-orange-100 px-10 py-2 rounded-full text-center">€ 22.60</span>
+        </div>
+
+        <!-- Card 6 -->
+        <div class="flex flex-col bg-gray-100 hover:shadow-lg shadow-gray-950 hover:scale-110 rounded-2xl p-4 h-full">
+            <div class="w-full h-60 mb-5">
+                <img class="w-full h-full object-cover rounded-2xl" src="./images/cat comp.jpg" alt="Cat Companion">
+            </div>
+                <p class="font-normal text-lg text-zinc-600 mb-3">
+                FE STYLE-HOME , SPECIALIZED , VERY POPULAR
+                </p>
+            <div class="flex justify-between items-center w-full mb-5">
+                <h3 class="text-xl">Cat Companion</h3>
+                <i class="bg-white p-4 border-2 border-orange-400 rounded-full text-black bx bx-plus"></i>
+            </div>
+            <span class="inline-block bg-orange-100 px-10 py-2 rounded-full text-center">€ 22.60</span>
+        </div>
+
+        <!-- Card 7 -->
+        <div class="flex flex-col bg-gray-100 hover:shadow-lg shadow-gray-950 hover:scale-110 rounded-2xl p-4 h-full">
+            <div class="w-full h-60 mb-5">
+                <img class="w-full h-full object-cover rounded-2xl" src="./images/metal grooming comb.png" alt="Metal Grooming Comb">
+            </div>
+                <p class="font-normal text-lg text-zinc-600 mb-3">
+                FE STYLE-HOME , SPECIALIZED , VERY POPULAR
+                </p>
+            <div class="flex justify-between items-center w-full mb-5">
+                <h3 class="text-xl">Grooming Comb</h3>
+                <i class="bg-white p-4 border-2 border-orange-400 rounded-full text-black bx bx-plus"></i>
+            </div>
+            <span class="inline-block bg-orange-100 px-10 py-2 rounded-full text-center">€ 22.60</span>
+        </div>
+
+        <!-- Card 8 -->
+        <div class="flex flex-col bg-gray-100 hover:shadow-lg shadow-gray-950 hover:scale-110 rounded-2xl p-4 h-full">
+            <div class="w-full h-60 mb-5">
+                <img class="w-full h-full object-cover rounded-2xl" src="./images/cats-play-stick.jpg" alt="Cat Play Stick">
+            </div>
+                <p class="font-normal text-lg text-zinc-600 mb-3">
+                FE STYLE-HOME , SPECIALIZED , VERY POPULAR
+                </p>
+            <div class="flex justify-between items-center w-full mb-5">
+                <h3 class="text-xl">Cat Play Stick</h3>
+                <i class="bg-white p-4 border-2 border-orange-400 rounded-full text-black bx bx-plus"></i>
+            </div>
+            <span class="inline-block bg-orange-100 px-10 py-2 rounded-full text-center">€ 22.60</span>
+        </div>
+    </div>
+    <!-- Excellent coat  -->
+     <div class=" flex flex-col md:flex-row justify-between items-center gap-20 px-[20%] mb-20">
+        <div class="bg-[url('./images/cat-bg-img.svg')] bg-orange-100 rounded-full bg-cover bg-no-repeat flex items-center justify-center">
+            <img class="w-1/2 h-1/2 object-contain rounded-full hover:scale-110" src="./images/yellow-cat.jpg" alt="yellow-cat">
+        </div>
+        <div class="w-full h-auto">
+            <img class="w-20 h-20 object-contain " src="./images/cat-fingers.png" alt="cat-finger-icon">
+            <h2 class="font-semibold text-4xl text-gray-900 mb-5">
+                Give your cat an excellent coat
+            </h2>
+            <p class="font-normal text-lg text-zinc-500 mb-10">
+                Give your cat the ultimate grooming experience with our excellent cat hair care products
+            </p>
+            <div class="bg-blue-950 px-7 py-3 rounded-full flex justify-between items-center gap-10">
+                <a class="font-medium text-xl text-white" href="#">See our products</a>
+                <i class="bg-white p-2 rounded-full text-black text-3xl bx bx-plus"></i>
+                </div>
+        </div>
+    </div>
+    <!-- Read our blog --> 
+     <!-- Blog Section -->
+    <div class="px-[20%] py-10 bg-blue-100">
+    <div class="text-center font-bold text-6xl text-gray-950 mb-10">
+        <h1>Read our blog</h1>
+    </div>
+
+    <!-- Blog Cards -->
+    <div class="grid grid-cols-1 md:grid-cols-3 items-center gap-10 p-2 cursor-pointer">
+        <!-- Card 1 -->
+        <div class="bg-white p-4 rounded-2xl shadow-lg shadow-blue-500 hover:scale-110 transition-all duration-700">
+        <img class="w-full object-contain rounded-2xl mb-3" src="./images/blog-card-1st-cat.jpg" alt="cat">
+        <span class="text-xl text-blue-800 mb-3 block">📅 10/19/2025</span>
+        <p class="font-semibold text-2xl text-blue-950">
+            🐈 Why do some cats damage the house and others don't?
+        </p>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="bg-white p-4 rounded-2xl shadow-lg shadow-blue-500 hover:scale-110 transition-all duration-700">
+        <img class="w-full object-contain rounded-2xl mb-3" src="./images/oil-for-2nd-cats.jpg" alt="cat">
+        <span class="text-xl text-blue-800 mb-3 block">📅 10/19/2025</span>
+        <p class="font-semibold text-2xl text-blue-950">
+            🐈 Why do some cats damage the house and others don't?
+        </p>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="bg-white p-4 rounded-2xl shadow-lg shadow-blue-500 hover:scale-110 transition-all duration-700">
+        <img class="w-full object-contain rounded-2xl mb-3" src="./images/cats-eyes-beard.jpg" alt="cat">
+        <span class="text-xl text-blue-800 mb-3 block">📅 10/19/2025</span>
+        <p class="font-semibold text-2xl text-blue-950">
+            🐈 Why do some cats damage the house and others don't?
+        </p>
+        </div>
+    </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-[#001638] w-full h-auto text-white ">
+    <div class="px-[20%] py-10 flex flex-col md:flex-row flex-wrap justify-between items-start gap-20 leading-relaxed">
+        
+        <!-- Communication -->
+        <div class="flex flex-col gap-5">
+        <h3 class="font-bold text-3xl hover:text-pink-300">Communication</h3>
+        <div class="flex flex-col gap-5 font-semibold text-xl items-start">
+            <span class="hover:text-pink-600">Info@catsshop.com</span>
+            <span class="hover:text-pink-600">📞 630-912-61-57</span>
+        </div>
+        </div>
+
+        <!-- Information -->
+        <div class="flex flex-col gap-5">
+        <h3 class="font-bold text-3xl hover:text-pink-300">Information</h3>
+        <a  class="hover:text-pink-600" href="#">About us</a>
+        <a  class="hover:text-pink-600" href="#">Blog</a>
+        <a  class="hover:text-pink-600" href="#">Communication</a>
+        <a  class="hover:text-pink-600" href="#">Returns Policy</a>
+        <a  class="hover:text-pink-600" href="#">Shipping Methods</a>
+        <a  class="hover:text-pink-600" href="#">Privacy Policy</a>
+        <a  class="hover:text-pink-600" href="#">Terms of Use</a>
+        </div>
+
+        <!-- Account -->
+        <div class="flex flex-col items-start gap-5">
+        <h3 class="font-bold text-3xl hover:text-pink-300">Account</h3>
+        <a  class="hover:text-pink-600" href="#">Products</a>
+        <a  class="hover:text-pink-600" href="#">My account</a>
+        <a  class="hover:text-pink-600" href="#">Backet</a>
+        <a  class="hover:text-pink-600" href="#">Cashier</a>
+        </div>
+
+        <!-- Social Media -->
+        <div class="flex flex-col items-start gap-5">
+        <h3 class="font-bold text-3xl hover:text-pink-300">Social Media</h3>
+        <div class="flex flex-wrap gap-5 mb-10">
+            <!-- Twitter -->
+            <div class="w-14 h-14 rounded-full bg-gray-800 hover:bg-gradient-to-tr hover:from-blue-500 hover:via-blue-400 hover:to-pink-500 flex items-center justify-center text-white text-2xl shadow-md transition-all duration-300">
+            <i class="fa-brands fa-twitter"></i>
+            </div>
+            <!-- Skype -->
+            <div class="w-14 h-14 rounded-full bg-gray-800 hover:bg-gradient-to-tr hover:from-purple-600 hover:via-purple-400 hover:to-pink-500 flex items-center justify-center text-white text-2xl shadow-md transition-all duration-300">
+            <i class="fa-brands fa-skype"></i>
+            </div>
+            <!-- Instagram -->
+            <div class="w-14 h-14 rounded-full bg-gray-800 hover:bg-gradient-to-tr hover:from-pink-500 hover:via-purple-500 hover:to-blue-500 flex items-center justify-center text-white text-2xl shadow-md transition-all duration-300">
+            <i class="fa-brands fa-instagram"></i>
+            </div>
+        </div>
+        </div>
+
+    </div>
+    </footer>
+    <div class="bg-gray-200 px-[20%] py-10">
+        <div class="flex justify-between items-center gap-10">
+            <p class="font-medium text-xl text-zinc-500 hover:text-pink-400">Copyright © 2025 Cat-shop.gr | Powered by Cat-shop by Sanat</p>
+            <img class="w-1/4 object-contain" src="./images/Paymentstype.png" alt="payment types">
+        </div>
+    </div>
+
+     
+</body>
+</html>

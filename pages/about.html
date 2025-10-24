@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catshop</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href='https://cdn.boxicons.com/fonts/basic/boxicons.min.css' rel='stylesheet'>
+    <!-- Font Awesome (cdnjs CDN, v7) -->
+   <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+  />
+<body>
+     <!-- Topbar -->
+     <div class="flex justify-between items-center gap-10 px-[5%] py-10">
+           <div class="flex flex-col items-start p-6">
+                <h1 class="text-3xl font-extrabold bg-gradient-to-r from-pink-500 via-purple-500 to-blue-500 text-transparent bg-clip-text">
+                    Cat.shop
+                </h1>
+            </div>
+
+
+        <div class="hidden md:block w-1/3">
+            <form class="bg-[#e5e0f3] flex items-center gap-20 justify-between px-6 py-4 rounded-full w-full">
+                <input
+                    class="font-normal text-xl bg-transparent outline-none placeholder:text-gray-600"
+                    type="search"
+                    placeholder="Search for products..."
+                />
+                <i class="bx bx-search text-2xl text-gray-700"></i>
+            </form>
+
+        </div>
+        <div class=" hidden md:flex justify-center items-center gap-7 font-semibold text-3xl">
+            <i class='bx  bx-heart-break'  ></i> 
+            <i class='bx  bx-user'  ></i>
+            <i class='bx  bx-cart'  ></i> 
+        </div>
+          <div class="md:hidden text-3xl">
+            <i class="bx bx-menu"></i>
+        </div>
+     </div>
+     <!-- Navbar -->
+    <nav class="bg-gray-200 p-4 flex justify-center items-center gap-6 ">
+            <a href="../index.html" class="text-gray-950 font-semibold text-xl  hover:text-pink-500 hover:underline">Home</a>
+
+        <div class="relative group">
+            <button class="flex items-center gap-2 text-gray-950 font-semibold text-xl ">
+            Products <i class="fa-solid fa-caret-down"></i>
+            </button>
+
+            <!-- Dropdown -->
+            <div class="absolute hidden group-hover:block bg-white shadow-lg shadow-blue-800 rounded-xl p-10 w-[500px]">
+                <h3 class="font-bold text-gray-950 mb-4">Products</h3>
+            
+                <div class="grid grid-cols-2 gap-2 text-gray-700">
+                    <a href="grooming.html" class="capitalize hover:text-pink-500 ">Grooming & Hygiene</a>
+                    <a href="toys.html" class="capitalize hover:text-pink-500">Toys & Playtime</a>
+                    <a href="beds.html" class="capitalize hover:text-pink-500">Beds & Hammocks</a>
+                    <a href="carriers.html" class="capitalize hover:text-pink-500">Carriers & Travel</a>
+                    <a href="scratching.html" class="capitalize hover:text-pink-500">Scratching Posts</a>
+                    <a href="collars.html" class="capitalize hover:text-pink-500">Collars & Harnesses</a>
+                    <a href="home.html" class="capitalize hover:text-pink-500">Home & Lifestyle</a>
+                    <a href="health.html" class="capitalize hover:text-pink-500">Health & Wellness</a>
+                    <a href="litter.html" class="capitalize hover:text-pink-500">Litter & Accessories</a>
+                    <a href="food.html" class="capitalize hover:text-pink-500">Food & Treats</a>
+                </div>
+
+            </div>
+        </div>
+
+            <a href="../pages/about.html" class="text-gray-950 font-semibold text-xl hover:text-pink-500 hover:underline">About Us</a>
+            <a href="../pages/blog.html" class="text-gray-950 font-semibold text-xl hover:text-pink-500 hover:underline">Blog</a>
+            <a href="#" class="text-gray-950 font-semibold text-xl hover:text-pink-500 hover:underline">Communication</a>
+    </nav>
+    <!-- About section page-->
+     <div class="bg-zinc-100 flex flex-col justify-center items-center px-[20%] py-10">
+        <h1 class="font-bold text-6xl text-gray-950 mb-2">About us</h1>
+        <h3 class="font-normal text-2xl text-zinc-500">Home / About us</h3>
+     </div>
+     <!-- Welcome to the cat-shop -->
+   <div class=" flex flex-col md:flex-row justify-between items-center gap-40 px-[20%] mt-20 mb-20">
+        <div class="bg-[url('../images/bg-line.svg')] bg-orange-100 rounded-full bg-cover bg-no-repeat flex items-center justify-center text-7xl w-full h-[600px] overflow-hidden">
+        <img class="object-cover border-dashed w-full h-full rounded-full hover:scale-110 transition-transform duration-500" src="../images/yellowcat.little duck2.jpg" alt="yellow-cat">
+        </div>
+
+        <div class="w-full h-auto">
+            <img class="w-20 h-20 object-contain " src="../images/cat-fingers.png" alt="cat-finger-icon">
+            <h2 class="font-semibold text-4xl text-gray-900 mb-5">
+                Welcome to Cat-Shop
+            </h2>
+            <p class="font-normal text-lg text-zinc-500 mb-10">
+                Welcome to Cat-Shop.gr, your ultimate destination for all things cat-related in Greece! We are a dedicated team of cat lovers who are passionate about providing high-quality products and a pleasant shopping experience for fellow feline lovers.
+            </p>
+        </div>
+    </div>
+    <!-- Our Mission -->
+    <div class="px-[20%] py-10">
+        <div class="flex flex-row md:flex-col justify-center flex-wrap items-center w-2/2">
+            <img class="w-20 h-20 object-contain " src="../images/cat-fingers.png" alt="cat-finger-icon">
+            <h2 class="font-semibold text-4xl text-gray-900 mb-5">
+                Welcome to Cat-Shop
+            </h2>
+            <p class="font-normal text-lg text-zinc-500 mb-10">
+                Welcome to Cat-Shop.gr, your ultimate destination for all things cat-related in Greece! We are a dedicated team of cat lovers who are passionate about providing high-quality products and a pleasant shopping experience for fellow feline lovers.
+            </p>
+            <div class="flex flex-col md:flex-row  items-center md:items-start md:justify-between gap-5">
+                <div class="flex flex-col justify-center items-start">
+                    <i class='font-bold text-9xl text-pink-500 text-center bx  bx-cart-minus'></i> 
+                    <h2 class="font-semibold text-2xl mb-3">
+                        Excellent product selection
+                    </h2>
+                    <p class="font-medium text-xl text-zinc-500">
+                        We pride ourselves on curating an extensive collection of cat products that are functional and stylish.
+                    </p>
+                </div>
+                <div class="flex flex-col justify-center items-start">
+                    <i class='font-bold text-9xl text-pink-500 text-center bx  bx-user'  ></i>   
+                    <h2 class="font-semibold text-2xl mb-3">
+                        Excellent product selection
+                    </h2>
+                    <p class="font-medium text-xl text-zinc-500">
+                        We are dedicated to providing excellent customer service and ensuring your satisfaction at every step of the journey.
+                    </p>
+                </div>
+                <div class="flex flex-col justify-center items-start">
+                    <i class='font-bold text-9xl text-pink-500 bx  bx-checkbox-checked' ></i> 
+                    <h2 class="font-semibold text-2xl mb-3">
+                        Excellent product selection
+                    </h2>
+                    <p class="font-medium text-xl text-zinc-500">
+                        We understand the importance of convenience in today's fast-paced world.
+                    </p>
+                </div>
+            </div>
+        </div>
+     </div>
+     <!-- Become a member of cat shop -->
+      <div class="bg-gray-100 flex flex-col md:flex-row justify-between items-center gap-40 px-[20%] py-10 mt-20 mb-20">
+        <div class="bg-[url('../images/bg-line.svg')] bg-orange-100  bg-cover bg-no-repeat flex items-center justify-center text-7xl w-full h-[750px] rounded-full overflow-hidden">
+        <img class="object-cover  w-full h-[750px] rounded-xl  hover:scale-110 transition-transform duration-500" src="../images/little_cat.jpg" alt="yellow-cat">
+        </div>
+
+        <div class="w-full h-auto">
+            <img class="w-20 h-20 object-contain " src="../images/cat-fingers.png" alt="cat-finger-icon">
+            <h2 class="font-semibold text-4xl text-gray-900 mb-5">
+                Become a member of the Cat-Shop.gr family
+            </h2>
+            <p class="font-normal text-lg text-zinc-500 mb-10">
+                Whether you are a new cat owner or an experienced cat lover, we invite you to explore our huge variety of products and become a member of the Cat-Shop.gr family.
+            </p>
+        </div>
+    </div>
+    <!-- Contact us today -->
+     <div class="px-[20%] py-10 flex flex-col md:flex-row md:justify-between items-start gap-10 mb-20">
+         <div class="w-1/3 h-auto">
+            <h2 class="font-bold text-4xl text-gray-900 mb-5">
+                Give your cat an excellent coat
+            </h2>
+            <p class="font-normal text-lg text-zinc-500 mb-10">
+                Give your cat the ultimate grooming experience with our excellent cat hair care products
+            </p>
+            <div class="bg-blue-950 px-6 py-3 rounded-full flex items-center justify-between gap-4 w-full">
+                <a class="font-medium text-base sm:text-xl text-white" href="#">See our products</a>
+                <i class="bg-white p-2 rounded-full text-black text-xl sm:text-3xl bx bx-plus"></i>
+            </div>
+        </div>
+        <div class="bg-blue-950 text-white rounded-4xl md:w-1/2">
+            <h2 class="p-10 font-semibold text-4xl mt-10">
+                Operating Hours
+            </h2>
+            <p class="p-10 font-medium text-xl mb-10">
+               We are available during the following hours: 
+            </p>
+            <div class="flex justify-between p-10 font-semibold text-xl border-b border-dotted">
+                <p>Monday</p>
+                <span>10:00 - 18:00</span>
+            </div>
+            <div class="flex justify-between gap-10 p-10 font-semibold text-xl border-b border-dotted">
+                <p>Tuesday</p>
+                <span>10:00 - 18:00</span>
+            </div>
+            <div class="flex justify-between gap-10 p-10 font-semibold text-xl border-b border-dotted">
+                <p>Wednesday</p>
+                <span>10:00 - 18:00</span>
+            </div>
+            <div class="flex justify-between gap-10 p-10 font-semibold text-xl border-b border-dotted">
+                <p>Thursday</p>
+                <span>10:00 - 18:00</span>
+            </div>
+            <div class="flex justify-between gap-10 p-10 font-semibold text-xl border-b border-dotted">
+                <p>Friday</p>
+                <span>10:00 - 18:00</span>
+            </div>
+            <div class="flex justify-between gap-10 p-10 font-semibold text-xl border-b border-dotted">
+                <p>Saturday</p>
+                <span>Closed</span>
+            </div>
+            <div class="flex justify-between gap-10 p-10 font-semibold text-xl border-b border-dotted">
+                <p>Sunday</p>
+                <span>Closed</span>
+            </div>
+        </div>
+     </div>
+  <!-- Footer -->
+    <footer class="bg-[#001638] w-full h-auto text-white ">
+    <div class="px-[20%] py-10 flex flex-col md:flex-row flex-wrap justify-between items-start gap-20 leading-relaxed">
+        
+        <!-- Communication -->
+        <div class="flex flex-col gap-5">
+        <h3 class="font-bold text-3xl hover:text-pink-300">Communication</h3>
+        <div class="flex flex-col gap-5 font-semibold text-xl items-start">
+            <span class="hover:text-pink-600">Info@catsshop.com</span>
+            <span class="hover:text-pink-600">📞 630-912-61-57</span>
+        </div>
+        </div>
+
+        <!-- Information -->
+        <div class="flex flex-col gap-5">
+        <h3 class="font-bold text-3xl hover:text-pink-300">Information</h3>
+        <a  class="hover:text-pink-600" href="#">About us</a>
+        <a  class="hover:text-pink-600" href="#">Blog</a>
+        <a  class="hover:text-pink-600" href="#">Communication</a>
+        <a  class="hover:text-pink-600" href="#">Returns Policy</a>
+        <a  class="hover:text-pink-600" href="#">Shipping Methods</a>
+        <a  class="hover:text-pink-600" href="#">Privacy Policy</a>
+        <a  class="hover:text-pink-600" href="#">Terms of Use</a>
+        </div>
+
+        <!-- Account -->
+        <div class="flex flex-col items-start gap-5">
+        <h3 class="font-bold text-3xl hover:text-pink-300">Account</h3>
+        <a  class="hover:text-pink-600" href="#">Products</a>
+        <a  class="hover:text-pink-600" href="#">My account</a>
+        <a  class="hover:text-pink-600" href="#">Backet</a>
+        <a  class="hover:text-pink-600" href="#">Cashier</a>
+        </div>
+
+        <!-- Social Media -->
+        <div class="flex flex-col items-start gap-5">
+        <h3 class="font-bold text-3xl hover:text-pink-300">Social Media</h3>
+        <div class="flex flex-wrap gap-5 mb-10">
+            <!-- Twitter -->
+            <div class="w-14 h-14 rounded-full bg-gray-800 hover:bg-gradient-to-tr hover:from-blue-500 hover:via-blue-400 hover:to-pink-500 flex items-center justify-center text-white text-2xl shadow-md transition-all duration-300">
+            <i class="fa-brands fa-twitter"></i>
+            </div>
+            <!-- Skype -->
+            <div class="w-14 h-14 rounded-full bg-gray-800 hover:bg-gradient-to-tr hover:from-purple-600 hover:via-purple-400 hover:to-pink-500 flex items-center justify-center text-white text-2xl shadow-md transition-all duration-300">
+            <i class="fa-brands fa-skype"></i>
+            </div>
+            <!-- Instagram -->
+            <div class="w-14 h-14 rounded-full bg-gray-800 hover:bg-gradient-to-tr hover:from-pink-500 hover:via-purple-500 hover:to-blue-500 flex items-center justify-center text-white text-2xl shadow-md transition-all duration-300">
+            <i class="fa-brands fa-instagram"></i>
+            </div>
+        </div>
+        </div>
+
+    </div>
+    </footer>
+    <div class="bg-gray-200 px-[20%] py-10">
+        <div class="flex justify-between items-center gap-10">
+            <p class="font-medium text-xl text-zinc-500 hover:text-pink-400">Copyright © 2025 Cat-shop.gr | Powered by Cat-shop by Sanat</p>
+            <img class="w-1/4 object-contain" src="../images/Paymentstype.png" alt="payment types">
+        </div>
+    </div>
+</body>
+</html>
